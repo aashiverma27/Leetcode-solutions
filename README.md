@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0263-ugly-number) |
+| [0268-missing-number](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0342-power-of-four) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0704-binary-search) |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0771-jewels-and-stones) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -97,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0389-find-the-difference) |
 | [1009-complement-of-base-10-integer](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1009-complement-of-base-10-integer) |
@@ -149,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0374-guess-number-higher-or-lower) |
@@ -167,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0905-sort-array-by-parity](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
