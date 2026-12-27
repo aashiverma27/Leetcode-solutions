@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2652-sum-multiples](https://github.com/aashiverma27/Leetcode-solutions/tree/master/2652-sum-multiples) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/aashiverma27/Leetcode-solutions/tree/master/2729-check-if-the-number-is-fascinating) |
 | [2843-count-symmetric-integers](https://github.com/aashiverma27/Leetcode-solutions/tree/master/2843-count-symmetric-integers) |
+| [3894-traffic-signal-color](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1108-defanging-an-ip-address](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
 | [1678-goal-parser-interpretation](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1678-goal-parser-interpretation) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [3894-traffic-signal-color](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/aashiverma27/Leetcode-solutions/tree/master/2180-count-integers-with-even-digit-sum) |
 | [3842-toggle-light-bulbs](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
