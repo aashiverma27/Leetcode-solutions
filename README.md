@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [2485-find-the-pivot-integer](https://github.com/aashiverma27/Leetcode-solutions/tree/master/2485-find-the-pivot-integer) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Newton's Method
 |  |
 | ------- |
