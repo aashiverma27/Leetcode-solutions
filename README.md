@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aashiverma27/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3842-toggle-light-bulbs](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0771-jewels-and-stones) |
 | [1748-sum-of-unique-elements](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aashiverma27/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/aashiverma27/Leetcode-solutions/tree/master/2729-check-if-the-number-is-fascinating) |
 | [3842-toggle-light-bulbs](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Recursion
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1108-defanging-an-ip-address](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
 | [1678-goal-parser-interpretation](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1678-goal-parser-interpretation) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aashiverma27/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
@@ -261,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0169-majority-element) |
 | [1748-sum-of-unique-elements](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aashiverma27/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
