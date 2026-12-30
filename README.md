@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3842-toggle-light-bulbs](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
