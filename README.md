@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0771-jewels-and-stones) |
 | [1748-sum-of-unique-elements](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
+| [1796-second-largest-digit-in-a-string](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aashiverma27/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/aashiverma27/Leetcode-solutions/tree/master/2729-check-if-the-number-is-fascinating) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/aashiverma27/Leetcode-solutions/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
 | [1678-goal-parser-interpretation](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1678-goal-parser-interpretation) |
+| [1796-second-largest-digit-in-a-string](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/aashiverma27/Leetcode-solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aashiverma27/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/aashiverma27/Leetcode-solutions/tree/master/3894-traffic-signal-color) |
